@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import { AuthProvider } from "@/components/auth-provider";
+import { siteConfig } from "@/config/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -16,11 +17,11 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "CampusConnect — Smart University Hub for Notes, AI & Events",
-    template: "%s | CampusConnect",
+    default: `${siteConfig.name} — ${siteConfig.tagline}`,
+    template: `%s | ${siteConfig.name}`,
   },
-  description:
-    "Full-stack student community platform for verified PDF notes sharing, AI-powered academic doubt solving, campus event management, and peer collaboration.",
+  description: siteConfig.description,
+  authors: [{ name: siteConfig.developerName, url: siteConfig.emailUrl }],
 };
 
 export default function RootLayout({

@@ -7,12 +7,15 @@ import {
   Bell,
   CheckCircle2,
   KeyRound,
+  Mail,
   Loader2,
   Palette,
+  Phone,
   Server,
 } from "lucide-react";
 import { useAuth } from "@/components/auth-provider";
 import { AppShell } from "@/components/layout/app-shell";
+import { siteConfig } from "@/config/site";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
@@ -352,6 +355,32 @@ export default function SettingsPage() {
                 Checking service status...
               </span>
             )}
+          </CardContent>
+        </Card>
+
+        {/* Developer Support */}
+        <Card>
+          <CardHeader>
+            <CardTitle className="text-lg">Developer &amp; Support</CardTitle>
+            <CardDescription>
+              {siteConfig.name} — Developed by {siteConfig.developerName}
+            </CardDescription>
+          </CardHeader>
+          <CardContent className="flex flex-wrap gap-4 text-sm">
+            <a
+              href={siteConfig.emailUrl}
+              className="inline-flex items-center gap-2 text-indigo-600 hover:underline dark:text-indigo-400"
+            >
+              <Mail className="h-4 w-4" />
+              {siteConfig.supportEmail}
+            </a>
+            <a
+              href={siteConfig.phoneUrl}
+              className="inline-flex items-center gap-2 text-violet-600 hover:underline dark:text-violet-400"
+            >
+              <Phone className="h-4 w-4" />
+              {siteConfig.supportPhone}
+            </a>
           </CardContent>
         </Card>
       </div>

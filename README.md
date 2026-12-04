@@ -15,7 +15,7 @@
 [![MongoDB](https://img.shields.io/badge/MongoDB-Mongoose_9-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
 [![OpenAI](https://img.shields.io/badge/OpenAI-Doubt_Solver-412991?style=for-the-badge&logo=openai&logoColor=white)](https://openai.com/)
 [![Cloudinary](https://img.shields.io/badge/Cloudinary-PDF_Storage-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)](https://cloudinary.com/)
-[![Vitest](https://img.shields.io/badge/Vitest-15_Passing-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)](https://vitest.dev/)
+[![Vitest](https://img.shields.io/badge/Vitest-16_Passing-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)](https://vitest.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4F46E5?style=for-the-badge)](LICENSE)
 
 </div>
@@ -30,6 +30,8 @@
 - **AI Academic Doubt Solver** powered by OpenAI with persistent chat history, code-block explanations, suggested prompts, and an explicitly labelled Demo Mode fallback when `OPENAI_API_KEY` is not set.
 - **Campus Events Hub** featuring event discovery, capacity tracking, and duplicate-safe registration/cancellation.
 - **Student Community & Admin Moderation** supporting subject-based discussions, threaded comments, content reporting, and a role-protected Admin Dashboard.
+
+**Developer:** Prashant Kumar | **Support Email:** [developer.prashant.kumar@gmail.com](mailto:developer.prashant.kumar@gmail.com) | **Support Phone:** [+91 8102985206](tel:+918102985206)
 
 ---
 
@@ -327,7 +329,11 @@ npm start
 
 ---
 
-## 16. Author & License
+## 16. Author, Support & License
 
-- **Project:** CampusConnect
+- **Project:** CampusConnect — Student Community Platform
+- **Developer:** Prashant Kumar
+- **Support Email:** [developer.prashant.kumar@gmail.com](mailto:developer.prashant.kumar@gmail.com)
+- **Support Phone:** [+91 8102985206](tel:+918102985206)
+- **Repository:** https://github.com/prashantkumardeveloper/campus-connect
 - **License:** Released under the [MIT License](LICENSE).

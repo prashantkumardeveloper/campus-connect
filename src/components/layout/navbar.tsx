@@ -59,7 +59,7 @@ export function Navbar() {
         <div className="flex items-center gap-6">
           <BrandLogo href={user ? "/dashboard" : "/"} />
 
-          <nav className="hidden items-center gap-1 md:flex">
+          <nav className="hidden items-center gap-1 lg:flex">
             {visibleLinks.map((item) => {
               const Icon = item.icon;
               const active =
@@ -189,7 +189,7 @@ export function Navbar() {
           <Button
             variant="ghost"
             size="icon"
-            className="md:hidden"
+            className="lg:hidden"
             aria-label="Toggle navigation menu"
             onClick={() => setMobileOpen((prev) => !prev)}
           >
@@ -203,7 +203,7 @@ export function Navbar() {
       </div>
 
       {mobileOpen && (
-        <div className="border-t border-slate-200 bg-white px-4 py-4 dark:border-slate-800 dark:bg-[#09090f] md:hidden">
+        <div className="border-t border-slate-200 bg-white px-4 py-4 dark:border-slate-800 dark:bg-[#09090f] lg:hidden">
           <div className="flex flex-col gap-1.5">
             {visibleLinks.map((item) => {
               const Icon = item.icon;

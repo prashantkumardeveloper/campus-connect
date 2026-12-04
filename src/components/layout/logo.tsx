@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { GraduationCap } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { siteConfig } from "@/config/site";
 
 export function BrandLogo({
   href = "/",
@@ -14,6 +15,7 @@ export function BrandLogo({
   return (
     <Link
       href={href}
+      aria-label={siteConfig.name}
       className={cn(
         "inline-flex items-center gap-2.5 font-bold tracking-tight transition-opacity hover:opacity-90",
         className
