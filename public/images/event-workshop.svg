@@ -1,0 +1,18 @@
+<svg width="800" height="420" viewBox="0 0 800 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ws-bg" x1="0" y1="0" x2="800" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="24" fill="url(#ws-bg)"/>
+  <rect x="460" y="70" width="275" height="280" rx="20" fill="white" fill-opacity="0.08" stroke="white" stroke-opacity="0.18"/>
+  <rect x="490" y="105" width="215" height="22" rx="6" fill="#818CF8" fill-opacity="0.5"/>
+  <rect x="490" y="145" width="165" height="16" rx="6" fill="white" fill-opacity="0.25"/>
+  <rect x="490" y="176" width="190" height="16" rx="6" fill="white" fill-opacity="0.2"/>
+  <rect x="490" y="218" width="215" height="92" rx="12" fill="#4F46E5" fill-opacity="0.45"/>
+  <text x="64" y="160" fill="#C4B5FD" font-family="system-ui, sans-serif" font-size="16" font-weight="700">HANDS-ON TECHNICAL WORKSHOP</text>
+  <text x="64" y="216" fill="white" font-family="system-ui, sans-serif" font-size="38" font-weight="800">Full-Stack System</text>
+  <text x="64" y="264" fill="white" font-family="system-ui, sans-serif" font-size="38" font-weight="800">Design &amp; Cloud</text>
+  <text x="64" y="314" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="18">Architecture • Scaling • Security</text>
+</svg>

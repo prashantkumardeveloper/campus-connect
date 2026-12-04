@@ -1,0 +1,41 @@
+<svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="banner-bg" x1="0" y1="0" x2="1280" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="45%" stop-color="#312E81"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </linearGradient>
+    <linearGradient id="badge-grad" x1="0" y1="0" x2="88" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="420" rx="28" fill="url(#banner-bg)"/>
+  <circle cx="1100" cy="85" r="180" fill="#818CF8" fill-opacity="0.12"/>
+  <circle cx="960" cy="360" r="140" fill="#A78BFA" fill-opacity="0.1"/>
+  <circle cx="150" cy="360" r="110" fill="#6366F1" fill-opacity="0.1"/>
+
+  <!-- Brand Mark -->
+  <rect x="76" y="78" width="72" height="72" rx="20" fill="url(#badge-grad)"/>
+  <path d="M112 96L90 107L112 118L134 107L112 96Z" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M96 112V126C96 129 103 133 112 133C121 133 128 129 128 126V112" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M134 107V122" stroke="#E0E7FF" stroke-width="3" stroke-linecap="round"/>
+
+  <text x="168" y="128" fill="white" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.03em">Campus<tspan fill="#A5B4FC">Connect</tspan></text>
+
+  <text x="76" y="210" fill="#F8FAFC" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="30" font-weight="700">Full-Stack University Knowledge &amp; Collaboration Platform</text>
+  <text x="76" y="252" fill="#CBD5E1" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="20">Verified PDF Notes Sharing • AI Academic Doubt Solver • Campus Events • Student Community</text>
+
+  <!-- Feature Pills -->
+  <rect x="76" y="302" width="190" height="44" rx="12" fill="white" fill-opacity="0.1" stroke="white" stroke-opacity="0.2"/>
+  <text x="102" y="330" fill="#E0E7FF" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Next.js 16 + TS</text>
+
+  <rect x="284" y="302" width="205" height="44" rx="12" fill="white" fill-opacity="0.1" stroke="white" stroke-opacity="0.2"/>
+  <text x="310" y="330" fill="#E0E7FF" font-family="system-ui, sans-serif" font-size="15" font-weight="600">MongoDB + Mongoose</text>
+
+  <rect x="507" y="302" width="180" height="44" rx="12" fill="white" fill-opacity="0.1" stroke="white" stroke-opacity="0.2"/>
+  <text x="536" y="330" fill="#E0E7FF" font-family="system-ui, sans-serif" font-size="15" font-weight="600">OpenAI Tutor</text>
+
+  <rect x="705" y="302" width="205" height="44" rx="12" fill="white" fill-opacity="0.1" stroke="white" stroke-opacity="0.2"/>
+  <text x="730" y="330" fill="#E0E7FF" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Cloudinary Storage</text>
+</svg>

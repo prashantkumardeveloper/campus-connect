@@ -1,0 +1,18 @@
+<svg width="800" height="420" viewBox="0 0 800 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sem-bg" x1="0" y1="0" x2="800" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#312E81"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="24" fill="url(#sem-bg)"/>
+  <path d="M520 320C560 220 640 160 730 110" stroke="#818CF8" stroke-width="4" stroke-dasharray="8 8"/>
+  <circle cx="520" cy="320" r="14" fill="#A5B4FC"/>
+  <circle cx="625" cy="200" r="18" fill="#7C3AED"/>
+  <circle cx="730" cy="110" r="14" fill="#C4B5FD"/>
+  <text x="64" y="150" fill="#A5B4FC" font-family="system-ui, sans-serif" font-size="16" font-weight="700">RESEARCH COLLOQUIUM</text>
+  <text x="64" y="210" fill="white" font-family="system-ui, sans-serif" font-size="40" font-weight="800">Applied Generative AI</text>
+  <text x="64" y="260" fill="white" font-family="system-ui, sans-serif" font-size="40" font-weight="800">Research Seminar</text>
+  <text x="64" y="315" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="19">RAG • Benchmarks • Responsible AI</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg width="800" height="420" viewBox="0 0 800 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="car-bg" x1="0" y1="0" x2="800" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3730A3"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="24" fill="url(#car-bg)"/>
+  <circle cx="640" cy="210" r="130" fill="#A78BFA" fill-opacity="0.18"/>
+  <circle cx="640" cy="210" r="80" fill="#C4B5FD" fill-opacity="0.22"/>
+  <text x="64" y="150" fill="#DDD6FE" font-family="system-ui, sans-serif" font-size="16" font-weight="700">UNIVERSITY PLACEMENT CELL</text>
+  <text x="64" y="210" fill="white" font-family="system-ui, sans-serif" font-size="40" font-weight="800">Spring Tech Career</text>
+  <text x="64" y="260" fill="white" font-family="system-ui, sans-serif" font-size="40" font-weight="800">&amp; Internship Fair</text>
+  <text x="64" y="315" fill="#E0E7FF" font-family="system-ui, sans-serif" font-size="19">35+ Partner Companies • Portfolio Reviews</text>
+</svg>
