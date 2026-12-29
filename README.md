@@ -9,6 +9,7 @@
 
 <h3>A Full-Stack University Knowledge, AI Doubt-Solving & Campus Collaboration Platform</h3>
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://campus-connect-dusky-beta.vercel.app)
 [![Next.js](https://img.shields.io/badge/Next.js-16.5-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.x-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
@@ -19,6 +20,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-4F46E5?style=for-the-badge)](LICENSE)
 
 </div>
+
+---
+
+## Live Demo
+
+- **Live Website:** https://campus-connect-dusky-beta.vercel.app
+- **Deployment Status:** Deployed on Vercel Production (`main` branch)
 
 ---
 
